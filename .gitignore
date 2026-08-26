@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+*.db
+*.pkl
+venv/
+.venv/
+node_modules/
+dist/
+.env
+*.log
+.DS_Store
+Thumbs.db
+backend/ml/models/*.pkl
+backend/ml/models/metrics.json
+backend/database/leadrecover.db
